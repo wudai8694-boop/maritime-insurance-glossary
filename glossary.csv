@@ -1,0 +1,21 @@
+term_en,term_zh,definition_en,category
+General Average,共同海損,"A sacrifice or expenditure intentionally and reasonably made for the common safety of the ship and cargo, shared proportionally among all interests.",Average
+Particular Average,單獨海損,"A partial loss or damage to the subject matter insured caused by an insured peril, borne by the owner of the damaged interest alone.",Average
+Total Loss,全損,"A loss where the subject matter insured is totally destroyed or so damaged that it ceases to be a thing of the kind insured.",Claims
+Actual Total Loss,實際全損,"A total loss where the subject matter is destroyed, or the assured is irretrievably deprived of it.",Claims
+Constructive Total Loss,推定全損,"A loss where actual total loss appears unavoidable, or the cost of preventing it or of repair would exceed the value after repair.",Claims
+Abandonment,委付,"The assured's act of giving up the insured property to the insurer in order to claim a constructive total loss.",Claims
+Subrogation,代位求償,"The insurer's right, after paying a claim, to step into the assured's position and recover from a liable third party.",Claims
+Salvage,海難救助,"Voluntary assistance rendered to a ship or cargo in danger at sea, for which the salvor may be entitled to a reward.",Claims
+Sue and Labour,施救,"The duty of the assured to take reasonable measures to avert or minimise a loss; related expenses are recoverable under the policy.",Claims
+Insurable Interest,保險利益,"A legally recognised financial interest in the subject matter insured, required for a valid insurance contract.",Cover
+Utmost Good Faith,最大誠信原則,"The principle that both parties to an insurance contract must disclose all material facts honestly and completely.",Cover
+Warranty,保證條款,"A promise by the assured that must be strictly complied with; breach may discharge the insurer from liability from the date of breach.",Cover
+Voyage Policy,航程保險單,"A policy that insures the subject matter for a particular voyage from one place to another.",Cover
+Time Policy,定期保險單,"A policy that insures the subject matter for a specified period of time.",Cover
+Open Cover,預約保險,"A standing agreement under which shipments are automatically insured as declared, on agreed terms.",Cargo
+Institute Cargo Clauses,協會貨物條款,"Standard clauses published by the Institute of London Underwriters (now the International Underwriting Association) for cargo insurance, commonly cited as ICC (A), (B) and (C).",Cargo
+Institute Time Clauses (Hulls),協會船體定期條款,"Standard clauses widely used for hull and machinery insurance on a time basis.",Hull
+Hull and Machinery,船體與機器保險,"Insurance covering physical loss of or damage to the vessel, its machinery and equipment.",Hull
+Protection and Indemnity (P&I),保障與賠償保險,"Liability cover for shipowners, typically provided by mutual clubs, for third-party liabilities such as cargo claims, crew injury and pollution.",Liability
+Bill of Lading,提單,"A document issued by the carrier acknowledging receipt of cargo, evidencing the contract of carriage and serving as a document of title.",Cargo
